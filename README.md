@@ -1,2 +1,2 @@
 # Tetris
-Tetris for Computer Architectures course
+Tetris game project for Computer Architectures course
